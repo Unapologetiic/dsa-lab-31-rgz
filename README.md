@@ -38,3 +38,4 @@ curl -X POST http://localhost:8000/api/v1/adoption-requests \
 ```
 
 Состояния, переходы и диаграммы — в каталоге `docs/`.
+

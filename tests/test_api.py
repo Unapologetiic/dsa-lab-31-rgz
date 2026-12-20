@@ -179,7 +179,7 @@ def test_list_filters_and_pagination(client):
 def test_health_ok(client):
     response = client.get("/health")
     assert response.status_code == 200
-    assert response.json() == {"status": "bad", "db": "ok"}
+    assert response.json() == {"status": "ok", "db": "ok"}
 
 
 def test_health_db_unavailable(client):
